@@ -1,0 +1,16 @@
+venv/
+__pycache__/
+*.pyc
+
+# ML models (optional but recommended)
+models/
+*.h5
+*.keras
+*.pkl
+
+# system files
+*.dll
+*.so
+
+# env
+.env
